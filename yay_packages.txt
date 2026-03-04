@@ -1,0 +1,17 @@
+arduino-ide
+arduino-ide-debug
+brave-bin
+bruno
+bruno-debug
+electron30-bin
+electron30-bin-debug
+google-chrome
+i3lock-color
+i3lock-color-debug
+openboard
+openboard-debug
+opencode-bin
+vpn-slice
+yay
+yay-debug
+zoom
